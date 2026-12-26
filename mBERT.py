@@ -47,9 +47,7 @@ from sklearn.metrics import (
 # 1. Configuration
 # ============================================================
 
-DATA_PATH = (
-    "/content/drive/MyDrive/PHD Folder/QA Model and Dataset/AmHQA2690.csv"
-)
+DATA_PATH = "AmHQA.csv"
 
 MODEL_NAME = (
     "Davlan/bert-base-multilingual-cased-finetuned-amharic"
