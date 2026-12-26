@@ -52,8 +52,8 @@ from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau
 # 1. Configuration
 # ============================================================
 
-DATA_PATH = "/content/drive/MyDrive/PHD Folder/QA Model and Dataset/AmHQA2690.csv"
-WORD2VEC_PATH = "/content/drive/MyDrive/PHD Folder/amharic_word2vec.bin"
+DATA_PATH = "AmHQA.csv"
+WORD2VEC_PATH = "amharic_word2vec.bin"
 OUTPUT_DIR = "cnn_word2vec_five_seed_results"
 
 QUESTION_COL = "Question"
