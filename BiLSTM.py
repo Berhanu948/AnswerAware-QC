@@ -44,7 +44,7 @@ from tensorflow.keras.callbacks import EarlyStopping, ReduceLROnPlateau
 # ============================================================
 DATA_PATH = "AmHQA.csv"
 WORD2VEC_PATH = "amharic_word2vec.bin"
-OUTPUT_DIR = "gru_word2vec_five_seed_results"
+OUTPUT_DIR = "Bilstm_word2vec_five_seed_results"
 
 QUESTION_COL = "Question"
 LABEL_COL = "Category"
